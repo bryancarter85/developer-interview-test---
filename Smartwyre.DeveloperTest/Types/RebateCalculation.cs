@@ -1,4 +1,6 @@
-﻿namespace Smartwyre.DeveloperTest.Types;
+﻿using System.Collections.Generic;
+
+namespace Smartwyre.DeveloperTest.Types;
 
 public class RebateCalculation
 {
@@ -7,4 +9,5 @@ public class RebateCalculation
     public string RebateIdentifier { get; set; }
     public IncentiveType IncentiveType { get; set; }
     public decimal Amount { get; set; }
+    public Rebate Rebate { get; set; }
 }
